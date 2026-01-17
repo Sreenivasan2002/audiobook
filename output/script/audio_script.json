@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "title": "The Copper Key",
+    "chapter_id": "chapter_03",
+    "language": "en",
+    "target_duration_seconds": 180
+  },
+  "cast": [
+    {
+      "speaker_id": "spk_narrator",
+      "name": "Narrator",
+      "type": "narrator",
+      "voice_profile": {
+        "age": "adult",
+        "gender_presentation": "female",
+        "tone": "warm storytelling",
+        "pace": "medium",
+        "accent": "",
+        "notes": "Main narrator"
+      }
+    },
+    {
+      "speaker_id": "spk_mira",
+      "name": "Mira",
+      "type": "character",
+      "voice_profile": {
+        "age": "teen",
+        "gender_presentation": "female",
+        "tone": "cautious",
+        "pace": "medium",
+        "accent": "",
+        "notes": "Protagonist"
+      }
+    },
+    {
+      "speaker_id": "spk_jonah",
+      "name": "Jonah",
+      "type": "character",
+      "voice_profile": {
+        "age": "adult",
+        "gender_presentation": "male",
+        "tone": "mysterious",
+        "pace": "medium",
+        "accent": "",
+        "notes": "Mysterious stranger"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "setting": "Rainy train station at night",
+      "ambience": {
+        "description": "Rain and distant thunder",
+        "bgm_style": "suspenseful ambient",
+        "loop": true
+      },
+      "timeline": [
+        {
+          "t": 0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "rain",
+            "description": "steady rain",
+            "suggested_asset": "rain.wav"
+          }
+        },
+        {
+          "t": 2,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The rain started as a polite tapping, then turned into a steady drumming.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "I need to get to Platform Nine quickly.",
+          "emotion": "cautious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "footsteps",
+            "description": "Mira's footsteps",
+            "suggested_asset": "footsteps.wav"
+          }
+        },
+        {
+          "t": 8,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira pulled her hood tighter and checked the time.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 11,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The station smelled of wet concrete and burnt coffee.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "door",
+            "description": "door opening",
+            "suggested_asset": "door.wav"
+          }
+        },
+        {
+          "t": 14,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Platform Nine sat at the far end, unmarked and ignored.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "hum",
+            "description": "overhead lights humming",
+            "suggested_asset": "hum.wav"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "setting": "Platform Nine",
+      "ambience": {
+        "description": "Quiet platform with dripping water",
+        "bgm_style": "suspenseful ambient",
+        "loop": true
+      },
+      "timeline": [
+        {
+          "t": 0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira hesitated at the edge of the tracks.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "rain",
+            "description": "steady rain",
+            "suggested_asset": "rain.wav"
+          }
+        },
+        {
+          "t": 3,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "You're late.",
+          "emotion": "mysterious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 6,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Who are you?",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 9,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "I know about the key.",
+          "emotion": "mysterious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 12,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Suddenly, a loud crash echoed from the entrance.",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "door",
+            "description": "door slamming",
+            "suggested_asset": "door.wav"
+          }
+        },
+        {
+          "t": 15,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "We need to go, now!",
+          "emotion": "excited",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "footsteps",
+            "description": "running footsteps",
+            "suggested_asset": "footsteps.wav"
+          }
+        }
+      ]
+    }
+  ],
+  "rendering_notes": {
+    "mixing_guidance": [
+      "Duck BGM under dialogue",
+      "Fade SFX naturally"
+    ],
+    "provider_assumptions": [
+      "Using OpenAI TTS",
+      "Emotions via text markup"
+    ]
+  }
+}

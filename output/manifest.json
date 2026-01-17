@@ -1,0 +1,82 @@
+{
+  "project": "Audiobook Generator - TTS with Multi-Speaker + Emotions + SFX",
+  "title": "The Copper Key",
+  "chapter": "Chapter 3: Rain on Platform Nine",
+  "providers": {
+    "script_generation": {
+      "provider": "OpenAI",
+      "model": "gpt-4o-mini"
+    },
+    "tts_primary": {
+      "provider": "OpenAI",
+      "model": "tts-1"
+    },
+    "tts_enhanced": {
+      "provider": "ElevenLabs",
+      "model": "eleven_multilingual_v2"
+    }
+  },
+  "cast_mapping": {
+    "spk_narrator": {
+      "name": "Narrator",
+      "openai_voice": "nova",
+      "elevenlabs_voice": "Bella",
+      "description": "Warm female narrator voice"
+    },
+    "spk_mira": {
+      "name": "Mira",
+      "openai_voice": "shimmer",
+      "elevenlabs_voice": "Gigi",
+      "description": "Young female protagonist"
+    },
+    "spk_jonah": {
+      "name": "Jonah",
+      "openai_voice": "onyx",
+      "elevenlabs_voice": "Daniel",
+      "description": "Mysterious male character"
+    }
+  },
+  "generated_files": {
+    "script": [
+      "script/audio_script.json",
+      "script/audio_script.md"
+    ],
+    "audio_openai": [
+      "audio/scene_01.mp3",
+      "audio/scene_02.mp3",
+      "audio/audiobook_final.mp3"
+    ],
+    "audio_mixed_sfx": [
+      "audio/scene_01_mix.mp3",
+      "audio/scene_02_mix.mp3",
+      "audio/audiobook_final_mix.mp3"
+    ],
+    "audio_elevenlabs": [
+      "audio/elevenlabs/scene_01.mp3",
+      "audio/elevenlabs/scene_02.mp3",
+      "audio/elevenlabs/audiobook_elevenlabs.mp3"
+    ],
+    "sfx": [
+      "sfx/rain.wav",
+      "sfx/footsteps.wav",
+      "sfx/door.wav",
+      "sfx/hum.wav",
+      "sfx/thunder.wav"
+    ],
+    "prompts": [
+      "prompts/script_prompt.md",
+      "prompts/casting_prompt.md"
+    ]
+  },
+  "known_limitations": [
+    "OpenAI TTS: Emotion tags approximated via text markup (caps, ellipses, punctuation)",
+    "ElevenLabs: Emotions controlled via stability/style parameters",
+    "SFX generated programmatically as placeholders (can be replaced with real assets)",
+    "Timestamps in script are approximate for reference only"
+  ],
+  "audio_versions": {
+    "audiobook_final.mp3": "OpenAI TTS, no SFX, 30.5 seconds",
+    "audiobook_final_mix.mp3": "OpenAI TTS + SFX mixed, 30.5 seconds",
+    "audiobook_elevenlabs.mp3": "ElevenLabs TTS, better voice quality, 29.9 seconds"
+  }
+}
