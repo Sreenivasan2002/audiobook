@@ -26,7 +26,7 @@
       "voice_profile": {
         "age": "teen",
         "gender_presentation": "female",
-        "tone": "cautious",
+        "tone": "neutral",
         "pace": "medium",
         "accent": "",
         "notes": "Protagonist"
@@ -39,7 +39,7 @@
       "voice_profile": {
         "age": "adult",
         "gender_presentation": "male",
-        "tone": "mysterious",
+        "tone": "serious",
         "pace": "medium",
         "accent": "",
         "notes": "Mysterious stranger"
@@ -77,7 +77,7 @@
           "t": 2,
           "event_type": "line",
           "speaker_id": "spk_narrator",
-          "text": "The rain started as a polite tapping, then turned into a steady drumming.",
+          "text": "The rain started as a polite tapping.",
           "emotion": "neutral",
           "delivery": {
             "pace": "medium",
@@ -92,23 +92,6 @@
         },
         {
           "t": 5,
-          "event_type": "line",
-          "speaker_id": "spk_mira",
-          "text": "I need to get to Platform Nine quickly.",
-          "emotion": "cautious",
-          "delivery": {
-            "pace": "medium",
-            "volume": "normal",
-            "pause_after_ms": 300
-          },
-          "sfx": {
-            "name": "footsteps",
-            "description": "Mira's footsteps",
-            "suggested_asset": "footsteps.wav"
-          }
-        },
-        {
-          "t": 8,
           "event_type": "line",
           "speaker_id": "spk_narrator",
           "text": "Mira pulled her hood tighter and checked the time.",
@@ -125,73 +108,28 @@
           }
         },
         {
-          "t": 11,
-          "event_type": "line",
-          "speaker_id": "spk_narrator",
-          "text": "The station smelled of wet concrete and burnt coffee.",
-          "emotion": "neutral",
+          "t": 8,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
           "delivery": {
             "pace": "medium",
             "volume": "normal",
-            "pause_after_ms": 300
+            "pause_after_ms": 0
           },
           "sfx": {
-            "name": "door",
-            "description": "door opening",
-            "suggested_asset": "door.wav"
+            "name": "footsteps",
+            "description": "Mira walking",
+            "suggested_asset": "footsteps.wav"
           }
         },
         {
-          "t": 14,
+          "t": 10,
           "event_type": "line",
           "speaker_id": "spk_narrator",
-          "text": "Platform Nine sat at the far end, unmarked and ignored.",
+          "text": "She stepped inside, warmth wrapping around her.",
           "emotion": "neutral",
-          "delivery": {
-            "pace": "medium",
-            "volume": "normal",
-            "pause_after_ms": 300
-          },
-          "sfx": {
-            "name": "hum",
-            "description": "overhead lights humming",
-            "suggested_asset": "hum.wav"
-          }
-        }
-      ]
-    },
-    {
-      "scene_id": "scene_02",
-      "setting": "Platform Nine",
-      "ambience": {
-        "description": "Quiet platform with dripping water",
-        "bgm_style": "suspenseful ambient",
-        "loop": true
-      },
-      "timeline": [
-        {
-          "t": 0,
-          "event_type": "line",
-          "speaker_id": "spk_narrator",
-          "text": "Mira hesitated at the edge of the tracks.",
-          "emotion": "neutral",
-          "delivery": {
-            "pace": "medium",
-            "volume": "normal",
-            "pause_after_ms": 300
-          },
-          "sfx": {
-            "name": "rain",
-            "description": "steady rain",
-            "suggested_asset": "rain.wav"
-          }
-        },
-        {
-          "t": 3,
-          "event_type": "line",
-          "speaker_id": "spk_jonah",
-          "text": "You're late.",
-          "emotion": "mysterious",
           "delivery": {
             "pace": "medium",
             "volume": "normal",
@@ -204,10 +142,259 @@
           }
         },
         {
-          "t": 6,
+          "t": 13,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The station smelled of wet concrete and burnt coffee.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 16,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira followed the signs to Platform Nine.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 19,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Platform Nine sat at the far end, unmarked and ignored.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 22,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira hesitated at the stairs down.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 25,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "door",
+            "description": "door opening",
+            "suggested_asset": "door.wav"
+          }
+        },
+        {
+          "t": 27,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She descended the steps into the quiet.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "setting": "Platform Nine",
+      "ambience": {
+        "description": "Quiet with occasional water drips",
+        "bgm_style": "suspenseful ambient",
+        "loop": true
+      },
+      "timeline": [
+        {
+          "t": 0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "hum",
+            "description": "distant humming",
+            "suggested_asset": "hum.wav"
+          }
+        },
+        {
+          "t": 2,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "At the edge of the tracks, a single bench sat.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "And then she saw him—a young man on the bench.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 8,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "You're late.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 11,
           "event_type": "line",
           "speaker_id": "spk_mira",
-          "text": "Who are you?",
+          "text": "I had to come alone.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 14,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Did you bring it?",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 17,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Yes, but I don't know why I'm here.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 20,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "rain",
+            "description": "intensifying rain",
+            "suggested_asset": "rain.wav"
+          }
+        },
+        {
+          "t": 22,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Suddenly, a shadow loomed behind them.",
           "emotion": "fearful",
           "delivery": {
             "pace": "medium",
@@ -221,11 +408,11 @@
           }
         },
         {
-          "t": 9,
+          "t": 25,
           "event_type": "line",
           "speaker_id": "spk_jonah",
-          "text": "I know about the key.",
-          "emotion": "mysterious",
+          "text": "We need to go, now!",
+          "emotion": "serious",
           "delivery": {
             "pace": "medium",
             "volume": "normal",
@@ -238,32 +425,15 @@
           }
         },
         {
-          "t": 12,
-          "event_type": "line",
-          "speaker_id": "spk_narrator",
-          "text": "Suddenly, a loud crash echoed from the entrance.",
-          "emotion": "surprised",
+          "t": 28,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
           "delivery": {
             "pace": "medium",
             "volume": "normal",
-            "pause_after_ms": 300
-          },
-          "sfx": {
-            "name": "door",
-            "description": "door slamming",
-            "suggested_asset": "door.wav"
-          }
-        },
-        {
-          "t": 15,
-          "event_type": "line",
-          "speaker_id": "spk_mira",
-          "text": "We need to go, now!",
-          "emotion": "excited",
-          "delivery": {
-            "pace": "medium",
-            "volume": "normal",
-            "pause_after_ms": 300
+            "pause_after_ms": 0
           },
           "sfx": {
             "name": "footsteps",
