@@ -1,72 +1,61 @@
-# The Copper Key - Audio Script
-## Chapter 3: Rain on Platform Nine
+# The Copper Key
 
----
+**Chapter:** chapter_03
 
 ## Cast
 
-| Speaker ID | Name | Voice | Description |
-|------------|------|-------|-------------|
-| spk_narrator | Narrator | nova | Warm female narrator, storytelling tone |
-| spk_mira | Mira | shimmer | Teen female, cautious and determined |
-| spk_jonah | Jonah | onyx | Adult male, mysterious and calm |
+- **Narrator** (narrator): warm storytelling | adult female
+- **Mira** (character): neutral | teen female
+- **Jonah** (character): serious | adult male
 
----
+## scene_01: Rainy train station at night
 
-## Scene 01: Rainy train station at night
+*Ambience: Rain and distant thunder*
 
-**Setting:** Rainy train station at night  
-**Ambience:** Rain and distant thunder  
-**BGM Style:** Suspenseful ambient (loop)
+*[SFX: rain - steady rain]*
 
-| Time | Type | Speaker | Text | Emotion | SFX |
-|------|------|---------|------|---------|-----|
-| 0s | SFX | - | - | - | 🔊 Rain (steady rain) |
-| 2s | Line | Narrator | The rain started as a polite tapping, then turned into a steady drumming. | neutral | - |
-| 5s | Line | Mira | I need to get to Platform Nine quickly. | cautious | 🔊 Footsteps |
-| 8s | Line | Narrator | Mira pulled her hood tighter and checked the time. | neutral | - |
-| 11s | Line | Narrator | The station smelled of wet concrete and burnt coffee. | neutral | 🔊 Door opening |
-| 14s | Line | Narrator | Platform Nine sat at the far end, unmarked and ignored. | neutral | 🔊 Overhead lights humming |
+**spk_narrator** *(neutral)* : The rain started as a polite tapping.
 
----
+**spk_narrator** *(neutral)* : Mira pulled her hood tighter and checked the time.
 
-## Scene 02: Platform Nine
+*[SFX: footsteps - Mira walking]*
 
-**Setting:** Platform Nine  
-**Ambience:** Quiet platform with dripping water  
-**BGM Style:** Suspenseful ambient (loop)
+**spk_narrator** *(neutral)* : She stepped inside, warmth wrapping around her.
 
-| Time | Type | Speaker | Text | Emotion | SFX |
-|------|------|---------|------|---------|-----|
-| 0s | Line | Narrator | Mira hesitated at the edge of the tracks. | neutral | 🔊 Rain |
-| 3s | Line | Jonah | You're late. | mysterious | - |
-| 6s | Line | Mira | Who are you? | fearful | - |
-| 9s | Line | Jonah | I know about the key. | mysterious | - |
-| 12s | Line | Narrator | Suddenly, a loud crash echoed from the entrance. | surprised | 🔊 Door slamming |
-| 15s | Line | Mira | We need to go, now! | excited | 🔊 Running footsteps |
+**spk_narrator** *(neutral)* : The station smelled of wet concrete and burnt coffee.
 
----
+**spk_narrator** *(neutral)* : Mira followed the signs to Platform Nine.
 
-## SFX Cue Sheet
+**spk_narrator** *(neutral)* : Platform Nine sat at the far end, unmarked and ignored.
 
-| Scene | Time | SFX Name | Description | Suggested Asset |
-|-------|------|----------|-------------|-----------------|
-| scene_01 | 0s | rain | Steady rain | rain.wav |
-| scene_01 | 5s | footsteps | Mira's footsteps | footsteps.wav |
-| scene_01 | 11s | door | Door opening | door.wav |
-| scene_01 | 14s | hum | Overhead lights humming | hum.wav |
-| scene_02 | 0s | rain | Steady rain | rain.wav |
-| scene_02 | 12s | door | Door slamming | door.wav |
-| scene_02 | 15s | footsteps | Running footsteps | footsteps.wav |
+**spk_narrator** *(neutral)* : Mira hesitated at the stairs down.
 
----
+*[SFX: door - door opening]*
 
-## Rendering Notes
+**spk_narrator** *(neutral)* : She descended the steps into the quiet.
 
-### Mixing Guidance
-- Duck BGM under dialogue
-- Fade SFX naturally
+## scene_02: Platform Nine
 
-### Provider Assumptions
-- Using OpenAI TTS (tts-1 model)
-- Emotions approximated via text markup (caps, ellipses, punctuation)
+*Ambience: Quiet with occasional water drips*
+
+*[SFX: hum - distant humming]*
+
+**spk_narrator** *(neutral)* : At the edge of the tracks, a single bench sat.
+
+**spk_narrator** *(neutral)* : And then she saw him—a young man on the bench.
+
+**spk_jonah** *(serious)* : You're late.
+
+**spk_mira** *(neutral)* : I had to come alone.
+
+**spk_jonah** *(serious)* : Did you bring it?
+
+**spk_mira** *(neutral)* : Yes, but I don't know why I'm here.
+
+*[SFX: rain - intensifying rain]*
+
+**spk_narrator** *(fearful)* : Suddenly, a shadow loomed behind them.
+
+**spk_jonah** *(serious)* : We need to go, now!
+
+*[SFX: footsteps - running footsteps]*
